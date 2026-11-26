@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Revolove Casino</string>
+
+    <string name="app_title">REVOLOVE CASINO</string>
+    <string name="app_tagline">ROUTE RELAY</string>
+    <string name="splash_subtitle">ROUTE RELAY · VIRTUAL CREDITS ONLY</string>
+    <string name="splash_loading">LOADING ROUTES</string>
+    <string name="disclaimer_virtual">VIRTUAL CREDITS ONLY · NO REAL MONEY</string>
+    <string name="disclaimer_offline">WORKS OFFLINE · NO PURCHASES</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_go">GO</string>
+    <string name="cta_undo">UNDO STEP</string>
+    <string name="cta_reset_route">RESET ROUTE</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+    <string name="cta_next_stage">NEXT STAGE</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_pause">PAUSE</string>
+    <string name="cta_levels">LEVELS</string>
+    <string name="cta_missions">MISSIONS</string>
+    <string name="cta_collection">COLLECTION</string>
+    <string name="cta_tutorial">TUTORIAL</string>
+    <string name="cta_settings">SETTINGS</string>
+    <string name="cta_next">NEXT</string>
+    <string name="cta_back">BACK</string>
+    <string name="cta_got_it">GOT IT</string>
+    <string name="cta_claim">CLAIM</string>
+    <string name="cta_claimed">CLAIMED</string>
+    <string name="cta_reset">RESET</string>
+    <string name="cta_cancel">CANCEL</string>
+    <string name="cta_reset_progress">RESET PROGRESS</string>
+
+    <string name="menu_stage_value">STAGE %1$d / %2$d</string>
+    <string name="menu_fraction">%1$d / %2$d</string>
+    <string name="menu_tutorial_review">REVIEW</string>
+    <string name="menu_tutorial_steps">4 STEPS</string>
+    <string name="menu_best_relay">BEST RELAY</string>
+    <string name="menu_stamps">STAMPS</string>
+    <string name="menu_hint">TAP ADJACENT DISTRICTS TO DRAW YOUR ROUTE</string>
+    <string name="menu_play_caption">STAGE %1$d · %2$s</string>
+
+    <string name="timer_relaxed">RELAXED 120S</string>
+    <string name="timer_standard">STANDARD 90S</string>
+    <string name="timer_express">EXPRESS 60S</string>
+
+    <string name="district_harbour">HARBOUR QUAY</string>
+    <string name="district_market">MARKET ROW</string>
+    <string name="district_glass">GLASS QUARTER</string>
+    <string name="district_night">NIGHT LOOP</string>
+
+    <string name="game_stage_seed">STAGE %1$d · SEED %2$d</string>
+    <string name="game_hint">TAP A NEIGHBOUR TILE TO EXTEND · TAP THE LAST TILE TO UNDO</string>
+    <string name="game_carried">CARRIED</string>
+    <string name="game_credits">CREDITS</string>
+    <string name="game_relay">RELAY</string>
+    <string name="game_dealing">DEALING ROUTE</string>
+    <string name="courier_description">Courier on the route head</string>
+
+    <string name="rate_value">x%1$s</string>
+    <string name="toll_cost">-%1$d</string>
+    <string name="surge_chip">x2</string>
+    <string name="marker_kiosk">C</string>
+    <string name="marker_toll">T</string>
+    <string name="marker_blocked">X</string>
+    <string name="marker_hub">H</string>
+    <string name="marker_depot">D</string>
+
+    <string name="tile_desc_plain">district, %1$d tokens</string>
+    <string name="tile_desc_surge">surge district, %1$d tokens</string>
+    <string name="tile_desc_kiosk">exchange kiosk, rate %1$s</string>
+    <string name="tile_desc_toll">toll gate, costs %1$d tokens</string>
+    <string name="tile_desc_blocked">roadworks, impassable</string>
+    <string name="tile_desc_depot">depot, route start</string>
+    <string name="tile_desc_hub">delivery hub, route target</string>
+    <string name="tile_desc_route">step %1$d of your route</string>
+
+    <string name="state_levels">stage %1$d of %2$d unlocked</string>
+    <string name="state_collection">%1$d of %2$d stamps</string>
+    <string name="state_missions">%1$d of %2$d missions ready</string>
+    <string name="state_best">best relay %1$d credits</string>
+    <string name="state_go_ready">ready to deliver</string>
+    <string name="state_go_disabled">disabled, route must reach the delivery hub</string>
+    <string name="state_stars">%1$d of 3 stars</string>
+    <string name="state_stage_unlocked">stage %1$d unlocked, %2$d stars</string>
+    <string name="state_stage_locked">stage %1$d locked</string>
+    <string name="state_stamp_unlocked">unlocked</string>
+    <string name="state_stamp_locked">locked, %1$d of %2$d</string>
+    <string name="state_claim_ready">ready to claim</string>
+    <string name="state_claim_locked">locked, %1$d of %2$d complete</string>
+    <string name="state_switch_on">ON</string>
+    <string name="state_switch_off">OFF</string>
+
+    <string name="outcome_delivered">RELAY DELIVERED</string>
+    <string name="outcome_expired">ROUTE EXPIRED</string>
+    <string name="outcome_collapsed">RELAY COLLAPSED</string>
+    <string name="outcome_stalled">RELAY STALLED</string>
+    <string name="result_subtitle">STAGE %1$d · %2$s · SEED %3$d</string>
+    <string name="result_seed_only">SEED %1$d</string>
+    <string name="result_new_best">NEW BEST</string>
+    <string name="result_tokens_banked">TOKENS BANKED</string>
+    <string name="result_surge_bonus">SURGE BONUS</string>
+    <string name="result_tolls_paid">TOLLS PAID</string>
+    <string name="result_overtime">OVERTIME X2</string>
+    <string name="result_no_stamps">NO NEW STAMPS THIS RUN</string>
+    <string name="result_mission_progress">%1$s %2$d / %3$d</string>
+
+    <string name="pause_title">RELAY PAUSED</string>
+    <string name="pause_body">The route timer is frozen at %1$d seconds. Resume the relay or return to the menu.</string>
+    <string name="reset_title">RESET EVERYTHING?</string>
+    <string name="reset_body">This clears stages, stars, best scores, stamps, missions and credits. It cannot be undone.</string>
+
+    <string name="title_level_map">LEVEL MAP</string>
+    <string name="title_tutorial">TUTORIAL</string>
+    <string name="title_collection">COLLECTION</string>
+    <string name="title_missions">MISSIONS</string>
+    <string name="title_settings">SETTINGS</string>
+
+    <string name="level_stage_number">STAGE %1$d</string>
+    <string name="level_best">BEST %1$s</string>
+    <string name="level_clear_previous">CLEAR STAGE %1$d</string>
+    <string name="level_locked_notice">FINISH THE PREVIOUS STAGE FIRST</string>
+
+    <string name="collection_locked_title">\? \? \?</string>
+    <string name="collection_empty">EARN YOUR FIRST STAMP ON A RELAY</string>
+
+    <string name="missions_footer">MISSIONS REFRESH AS YOU CLAIM THEM</string>
+    <string name="missions_reward">+%1$d CREDITS</string>
+
+    <string name="settings_timer_title">ROUTE TIMER</string>
+    <string name="settings_timer_desc">LONGER ROUTES, SMALLER OVERTIME BONUS</string>
+    <string name="settings_values_title">SHOW TILE VALUES</string>
+    <string name="settings_values_desc">HIDE TOKEN VALUES FOR A HARDER PLAN</string>
+    <string name="settings_contrast_title">HIGH-CONTRAST MARKERS</string>
+    <string name="settings_contrast_desc">TILE TYPES MARKED BY LETTER, NOT ONLY COLOUR</string>
+    <string name="settings_reset_title">RESET PROGRESS</string>
+    <string name="settings_reset_desc">CLEAR EVERY STAGE, STAMP AND CREDIT</string>
+
+    <string name="stamp_first_title">FIRST DELIVERY</string>
+    <string name="stamp_first_cond">COMPLETE ANY RELAY</string>
+    <string name="stamp_clean_title">CLEAN LINE</string>
+    <string name="stamp_clean_cond">DELIVER WITHOUT SPENDING AN INTEGRITY PIP</string>
+    <string name="stamp_mogul_title">MINT MOGUL</string>
+    <string name="stamp_mogul_cond">BANK 500 CREDITS IN ONE RELAY</string>
+    <string name="stamp_rate_title">RATE HUNTER</string>
+    <string name="stamp_rate_cond">BANK AT A KIOSK PAYING 2.5</string>
+    <string name="stamp_double_title">DOUBLE DIP</string>
+    <string name="stamp_double_cond">BANK AT TWO KIOSKS IN ONE ROUTE</string>
+    <string name="stamp_tollpayer_title">TOLL PAYER</string>
+    <string name="stamp_tollpayer_cond">PASS 3 TOLL GATES IN ONE ROUTE</string>
+    <string name="stamp_dodger_title">TOLL DODGER</string>
+    <string name="stamp_dodger_cond">DELIVER A TOLLED STAGE WITHOUT PAYING ONE</string>
+    <string name="stamp_surge_title">SURGE RIDER</string>
+    <string name="stamp_surge_cond">COLLECT 60 BONUS TOKENS IN THE SURGE AREA</string>
+    <string name="stamp_overtime_title">OVERTIME ACE</string>
+    <string name="stamp_overtime_cond">DELIVER WITH 50 SECONDS LEFT</string>
+    <string name="stamp_harbour_title">HARBOUR REGULAR</string>
+    <string name="stamp_harbour_cond">THREE STARS ON BOTH HARBOUR QUAY STAGES</string>
+    <string name="stamp_night_title">NIGHT LOOP RUNNER</string>
+    <string name="stamp_night_cond">DELIVER STAGE 8</string>
+    <string name="stamp_dispatcher_title">DISPATCHER</string>
+    <string name="stamp_dispatcher_cond">EARN 12000 LIFETIME CREDITS</string>
+
+    <string name="mission_relays_title">RELAY RUNNER</string>
+    <string name="mission_relays_desc">Deliver three relays</string>
+    <string name="mission_credits_title">MINT STREAM</string>
+    <string name="mission_credits_desc">Bank 400 credits in one relay</string>
+    <string name="mission_kiosks_title">KIOSK CIRCUIT</string>
+    <string name="mission_kiosks_desc">Use two kiosks in one route</string>
+    <string name="mission_seconds_title">CLOCK KEEPER</string>
+    <string name="mission_seconds_desc">Finish with 40 seconds left</string>
+    <string name="mission_tolls_title">TOLL ROUTE</string>
+    <string name="mission_tolls_desc">Pass two toll gates</string>
+    <string name="mission_tokens_title">TOKEN HAUL</string>
+    <string name="mission_tokens_desc">Collect 80 tokens in one relay</string>
+    <string name="mission_stars_title">PERFECT RUN</string>
+    <string name="mission_stars_desc">Earn three stars on any stage</string>
+    <string name="mission_glass_title">GLASS DELIVERY</string>
+    <string name="mission_glass_desc">Deliver a relay in Glass Quarter</string>
+    <string name="mission_clean_title">STEADY HAND</string>
+    <string name="mission_clean_desc">Deliver without a single misroute</string>
+
+    <string name="tutorial_step1_title">DRAW THE ROUTE</string>
+    <string name="tutorial_step1_body">Tap a tile next to the route head to extend the line. Tap the head again to undo that step.</string>
+    <string name="tutorial_step2_title">BANK AT A KIOSK</string>
+    <string name="tutorial_step2_body">Tokens pay face value at the hub. A kiosk converts the whole carried pile at its posted rate.</string>
+    <string name="tutorial_step3_title">MIND TOLLS AND ROADWORKS</string>
+    <string name="tutorial_step3_body">A toll takes 12 tokens to pass, roadworks are impassable, and two misroutes collapse the relay.</string>
+    <string name="tutorial_step4_title">DELIVER BEFORE THE TIMER</string>
+    <string name="tutorial_step4_body">The route must end on the delivery hub before the commit button lights up. Every second left is worth two credits.</string>
+</resources>
